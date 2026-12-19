@@ -1,0 +1,52 @@
+{
+  "name": "@fangluw/arcade-core",
+  "version": "2.0.0",
+  "description": "Game logic for 2048, Battleship and Liar's Dice as plain functions. No dependencies, no DOM, no framework.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./liars-dice": {
+      "types": "./dist/liars-dice.d.ts",
+      "default": "./dist/liars-dice.js"
+    }
+  },
+  "files": [
+    "src",
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "2048",
+    "battleship",
+    "liars-dice",
+    "game",
+    "puzzle",
+    "pure-functions"
+  ],
+  "author": "Carmen Fang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fangluw/arcade-core.git"
+  },
+  "homepage": "https://github.com/fangluw/arcade-core#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "types": "./dist/index.d.ts"
+}
